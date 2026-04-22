@@ -1,0 +1,29 @@
+{
+  "name": "projetopratico",
+  "version": "1.0.0",
+  "description": "API RESTful para gestao de clinica veterinaria com Express, PostgreSQL e ORM.",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js",
+    "test": "echo \"Sem testes automatizados configurados\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gabrielBorgesDornemann/projetoPratico.git"
+  },
+  "keywords": [],
+  "author": "Gabriel Borges Dornemann",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/gabrielBorgesDornemann/projetoPratico/issues"
+  },
+  "homepage": "https://github.com/gabrielBorgesDornemann/projetoPratico#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "pg": "^8.20.0",
+    "sequelize": "^6.37.8"
+  }
+}
